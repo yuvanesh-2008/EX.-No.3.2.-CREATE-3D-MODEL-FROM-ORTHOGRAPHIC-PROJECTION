@@ -1,5 +1,5 @@
 # EX No.3.2. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:06-12-2026
 ## AIM:
 To create a 3D model from given orthographic projection.
 
@@ -10,38 +10,49 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+STEP-1: Create a New Component
+1. Select Assemble → New Component.
+2. Enter the component name.
+3. Select the required component type.
+4. Click OK to create the component.
+STEP-2: Create an Offset Plane
+1. Select Construct → Offset Plane.
+2. Choose the required reference plane.
+3. Enter the offset distance.
+4. Click OK to create the plane.
+STEP-3: Apply Rectangular Pattern
+1. Select Create → Pattern → Rectangular Pattern.
+2. Select the required body or feature.
+3. Specify the direction and quantity.
+4. Click OK to complete the pattern.
+STEP-4: Apply Combine Operation
+1. Select Modify → Combine.
+2. Select the Target Body.
+3. Select the Tool Body.
+4. Choose the required operation and click OK.
+STEP-5: Apply Shell Feature
+1. Select Modify → Shell.
+2. Select the face to be removed.
+3. Enter the required wall thickness.
+4. Click OK to complete the shell operation.
+STEP-6: Create a Section Analysis
+1. Select Inspect → Section Analysis.
+2. Choose the required plane.
+3. Adjust the section position.
+4. Click OK to view the internal structure.
+STEP-7: Save the Final Model
+1. Select File → Save.
+2. Enter a suitable file name.
+3. Choose the required project location.
+4. Click Save to store the completed design
+<img width="1610" height="833" alt="Screenshot 2026-12-06 175051" src="https://github.com/user-attachments/assets/33deb162-de39-41a2-aa98-997db4cff68a" />
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
 
 ## OUTPUT:
+<img width="1214" height="721" alt="Screenshot 2026-12-06 175217" src="https://github.com/user-attachments/assets/e7f66b91-1dee-4c26-a152-034ec3230fac" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
